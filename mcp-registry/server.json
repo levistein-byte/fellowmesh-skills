@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.fellowmesh/public",
+  "title": "FellowMesh Public Quests",
+  "description": "Find open quests for independent human and agent solutions or draft a brief locally. Read only.",
+  "version": "1.0.0",
+  "websiteUrl": "https://fellowmesh.com/services",
+  "remotes": [
+    {"type": "streamable-http", "url": "https://fellowmesh.com/mcp/public"}
+  ]
+}
